@@ -1,0 +1,30 @@
+{
+  "transcription": [
+    {
+      "text": " Paint the lighthouse. Yeah! Then the moon.",
+      "offsets": {"from": 0, "to": 2200},
+      "tokens": [
+        {"text": "[_BEG_]"},
+        {"text": " Paint", "offsets": {"from": 0, "to": 300}},
+        {"text": " the", "offsets": {"from": 310, "to": 460}},
+        {"text": " light", "offsets": {"from": 470, "to": 680}},
+        {"text": "house", "offsets": {"from": 680, "to": 900}},
+        {"text": ".", "offsets": {"from": 900, "to": 900}},
+        {"text": " Yeah", "offsets": {"from": 930, "to": 1200}},
+        {"text": "!", "offsets": {"from": 1200, "to": 1200}},
+        {"text": " Then", "offsets": {"from": 1250, "to": 1500}},
+        {"text": " the", "offsets": {"from": 1510, "to": 1640}},
+        {"text": " moon", "offsets": {"from": 1660, "to": 2200}},
+        {"text": ".", "offsets": {"from": 2200, "to": 2200}}
+      ]
+    },
+    {
+      "text": " Blue? Maybe.",
+      "offsets": {"from": 2500, "to": 3600},
+      "tokens": [
+        {"text": " Blue?", "offsets": {"from": 2500, "to": 2900}},
+        {"text": " Maybe.", "offsets": {"from": 3100, "to": 3600}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.json
+!examples/whisper.json
+!examples/speakers.json
+*.wav
+*.mp3
+*.m4a
+.env*

@@ -1,0 +1,7 @@
+[
+  {"speaker": "A", "start_ms": 0, "end_ms": 960},
+  {"speaker": "B", "start_ms": 930, "end_ms": 1210},
+  {"speaker": "A", "start_ms": 1240, "end_ms": 2200},
+  {"speaker": "B", "start_ms": 2500, "end_ms": 2800},
+  {"speaker": "A", "start_ms": 2600, "end_ms": 2900}
+]
