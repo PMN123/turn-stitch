@@ -5,8 +5,42 @@ first speaker picking up again. Assigning one speaker to that entire segment
 loses the reply. Turn Stitch rebuilds words from Whisper tokens, compares each
 word with speaker activity intervals, and groups consecutive words into turns.
 
-It runs offline with Python 3.10+ and the standard library. It reads two explicit
-JSON paths and writes to standard output. It needs no audio or model downloads.
+It runs offline with Python 3.10+ and the standard library. Give it two JSON
+paths to print a transcript or build a self-contained speaker review page.
+It needs no audio or model downloads.
+
+## Review speaker labels
+
+On a Mac, double-click **demo.command** or run `./demo.command`. It opens a
+fictional print studio conversation in your browser. To create the same page
+without launching a browser, run the following command with a new output path.
+
+```sh
+python3 turn_stitch.py examples/studio/whisper.json examples/studio/speakers.json --review studio.html
+```
+
+Open `studio.html` in a modern browser. The first flag is **Amber?**.
+Theo and Jules each speak during 360 ms of the 520 ms word.
+
+1. Press **3** to try Jules, or **0** to record that the speaker is unknown.
+   Undo with **⌘Z** or **Ctrl+Z**. Disable Auto-advance to stay on a word.
+2. Select a word, a time, or an amber marker to inspect the evidence. Use
+   **J** and **K** to visit pending flags. **/** searches words and speakers.
+3. Choose **Save edits** and verify the JSON download before closing the tab.
+   Reopen the page and choose **Load edits** to resume. **Export** downloads
+   the whole corrected transcript as text or per-word JSON.
+
+To apply the downloaded edits in a pipeline, use the original input pair.
+
+```sh
+python3 turn_stitch.py examples/studio/whisper.json examples/studio/speakers.json \
+  --apply-review ~/Downloads/turn-stitch-edits.json --json
+```
+
+**Privacy.** The HTML contains the full transcript and speaker activity.
+Keep it and its downloads private. The page works from disk without a server,
+audio access or browser storage. Changes live in the tab until downloaded.
+See [review design and verification](REVIEW.md) for thresholds and limits.
 
 ## Try the example
 
@@ -81,3 +115,7 @@ python3 -B -m unittest -v
 The tests cover the CLI, invalid inputs, punctuation, brief interruptions, ties,
 gaps, nested intervals, and pause limits. A seeded test checks 2,400 word
 assignments against an independent millisecond-by-millisecond reference.
+Review tests check safe HTML generation, source matching, invalid edits and
+CLI round trips. For the optional browser suite, run `node tests/browser.cjs`
+with Playwright and Chromium installed. Add `--screens` to save synthetic
+previews under `preview/`.

@@ -1,0 +1,216 @@
+{
+  "transcription": [
+    {
+      "text": " Which lighthouse postcard goes to print this Friday?",
+      "offsets": {"from": 180, "to": 3190},
+      "tokens": [
+        {"text": "[_BEG_]"},
+        {"text": " Which", "offsets": {"from": 180, "to": 470}},
+        {"text": " light", "offsets": {"from": 485, "to": 750}},
+        {"text": "house", "offsets": {"from": 750, "to": 1110}},
+        {"text": " postcard", "offsets": {"from": 1125, "to": 1600}},
+        {"text": " goes", "offsets": {"from": 1615, "to": 1900}},
+        {"text": " to", "offsets": {"from": 1915, "to": 2050}},
+        {"text": " print", "offsets": {"from": 2065, "to": 2410}},
+        {"text": " this", "offsets": {"from": 2425, "to": 2660}},
+        {"text": " Friday", "offsets": {"from": 2675, "to": 3190}},
+        {"text": "?", "offsets": {"from": 3190, "to": 3190}}
+      ]
+    },
+    {
+      "text": " The dusk one. But the beam disappears in blue.",
+      "offsets": {"from": 3380, "to": 6590},
+      "tokens": [
+        {"text": " The", "offsets": {"from": 3380, "to": 3540}},
+        {"text": " dusk", "offsets": {"from": 3555, "to": 3930}},
+        {"text": " one", "offsets": {"from": 3945, "to": 4290}},
+        {"text": ".", "offsets": {"from": 4290, "to": 4290}},
+        {"text": " But", "offsets": {"from": 4470, "to": 4700}},
+        {"text": " the", "offsets": {"from": 4715, "to": 4840}},
+        {"text": " beam", "offsets": {"from": 4855, "to": 5220}},
+        {"text": " disappears", "offsets": {"from": 5235, "to": 6020}},
+        {"text": " in", "offsets": {"from": 6035, "to": 6180}},
+        {"text": " blue", "offsets": {"from": 6195, "to": 6590}},
+        {"text": ".", "offsets": {"from": 6590, "to": 6590}}
+      ]
+    },
+    {
+      "text": " Amber? We could give the beam its own ink.",
+      "offsets": {"from": 6800, "to": 10200},
+      "tokens": [
+        {"text": " Amber", "offsets": {"from": 6800, "to": 7320}},
+        {"text": "?", "offsets": {"from": 7320, "to": 7320}},
+        {"text": " We", "offsets": {"from": 7500, "to": 7790}},
+        {"text": " could", "offsets": {"from": 7805, "to": 8070}},
+        {"text": " give", "offsets": {"from": 8085, "to": 8430}},
+        {"text": " the", "offsets": {"from": 8445, "to": 8560}},
+        {"text": " beam", "offsets": {"from": 8575, "to": 9020}},
+        {"text": " its", "offsets": {"from": 9035, "to": 9290}},
+        {"text": " own", "offsets": {"from": 9305, "to": 9700}},
+        {"text": " ink", "offsets": {"from": 9715, "to": 10200}},
+        {"text": ".", "offsets": {"from": 10200, "to": 10200}}
+      ]
+    },
+    {
+      "text": " Two inks already. Can we use the paper?",
+      "offsets": {"from": 10500, "to": 13480},
+      "tokens": [
+        {"text": " Two", "offsets": {"from": 10500, "to": 10820}},
+        {"text": " inks", "offsets": {"from": 10835, "to": 11280}},
+        {"text": " already", "offsets": {"from": 11295, "to": 11940}},
+        {"text": ".", "offsets": {"from": 11940, "to": 11940}},
+        {"text": " Can", "offsets": {"from": 12120, "to": 12360}},
+        {"text": " we", "offsets": {"from": 12375, "to": 12510}},
+        {"text": " use", "offsets": {"from": 12525, "to": 12830}},
+        {"text": " the", "offsets": {"from": 12845, "to": 12990}},
+        {"text": " paper", "offsets": {"from": 13005, "to": 13480}},
+        {"text": "?", "offsets": {"from": 13480, "to": 13480}}
+      ]
+    },
+    {
+      "text": " Cream? That would make the windows glow too.",
+      "offsets": {"from": 13820, "to": 16900},
+      "tokens": [
+        {"text": " Cream", "offsets": {"from": 13820, "to": 14330}},
+        {"text": "?", "offsets": {"from": 14330, "to": 14330}},
+        {"text": " That", "offsets": {"from": 14510, "to": 14720}},
+        {"text": " would", "offsets": {"from": 14735, "to": 15030}},
+        {"text": " make", "offsets": {"from": 15045, "to": 15390}},
+        {"text": " the", "offsets": {"from": 15405, "to": 15570}},
+        {"text": " windows", "offsets": {"from": 15585, "to": 16160}},
+        {"text": " glow", "offsets": {"from": 16175, "to": 16580}},
+        {"text": " too", "offsets": {"from": 16595, "to": 16900}},
+        {"text": ".", "offsets": {"from": 16900, "to": 16900}}
+      ]
+    },
+    {
+      "text": " And the moon. Leave a little gap around it.",
+      "offsets": {"from": 17100, "to": 20260},
+      "tokens": [
+        {"text": " And", "offsets": {"from": 17100, "to": 17350}},
+        {"text": " the", "offsets": {"from": 17365, "to": 17540}},
+        {"text": " moon", "offsets": {"from": 17555, "to": 17990}},
+        {"text": ".", "offsets": {"from": 17990, "to": 17990}},
+        {"text": " Leave", "offsets": {"from": 18170, "to": 18550}},
+        {"text": " a", "offsets": {"from": 18565, "to": 18660}},
+        {"text": " little", "offsets": {"from": 18675, "to": 19110}},
+        {"text": " gap", "offsets": {"from": 19125, "to": 19510}},
+        {"text": " around", "offsets": {"from": 19525, "to": 20040}},
+        {"text": " it", "offsets": {"from": 20055, "to": 20260}},
+        {"text": ".", "offsets": {"from": 20260, "to": 20260}}
+      ]
+    },
+    {
+      "text": " Right. How small can we make that gap?",
+      "offsets": {"from": 20490, "to": 23280},
+      "tokens": [
+        {"text": " Right", "offsets": {"from": 20490, "to": 20890}},
+        {"text": ".", "offsets": {"from": 20890, "to": 20890}},
+        {"text": " How", "offsets": {"from": 21070, "to": 21340}},
+        {"text": " small", "offsets": {"from": 21355, "to": 21820}},
+        {"text": " can", "offsets": {"from": 21835, "to": 22070}},
+        {"text": " we", "offsets": {"from": 22085, "to": 22220}},
+        {"text": " make", "offsets": {"from": 22235, "to": 22590}},
+        {"text": " that", "offsets": {"from": 22605, "to": 22840}},
+        {"text": " gap", "offsets": {"from": 22855, "to": 23280}},
+        {"text": "?", "offsets": {"from": 23280, "to": 23280}}
+      ]
+    },
+    {
+      "text": " About a millimeter. Any less and the ink bleeds.",
+      "offsets": {"from": 23600, "to": 27300},
+      "tokens": [
+        {"text": " About", "offsets": {"from": 23600, "to": 23970}},
+        {"text": " a", "offsets": {"from": 23985, "to": 24050}},
+        {"text": " millimeter", "offsets": {"from": 24065, "to": 24970}},
+        {"text": ".", "offsets": {"from": 24970, "to": 24970}},
+        {"text": " Any", "offsets": {"from": 25150, "to": 25500}},
+        {"text": " less", "offsets": {"from": 25515, "to": 25890}},
+        {"text": " and", "offsets": {"from": 25905, "to": 26130}},
+        {"text": " the", "offsets": {"from": 26145, "to": 26320}},
+        {"text": " ink", "offsets": {"from": 26335, "to": 26680}},
+        {"text": " bleeds", "offsets": {"from": 26695, "to": 27300}},
+        {"text": ".", "offsets": {"from": 27300, "to": 27300}}
+      ]
+    },
+    {
+      "text": " Okay. I can pull a proof after lunch.",
+      "offsets": {"from": 27590, "to": 30740},
+      "tokens": [
+        {"text": " Okay", "offsets": {"from": 27590, "to": 27590}},
+        {"text": ".", "offsets": {"from": 27590, "to": 27590}},
+        {"text": " I", "offsets": {"from": 27770, "to": 28280}},
+        {"text": " can", "offsets": {"from": 28295, "to": 28560}},
+        {"text": " pull", "offsets": {"from": 28575, "to": 28910}},
+        {"text": " a", "offsets": {"from": 28925, "to": 29030}},
+        {"text": " proof", "offsets": {"from": 29045, "to": 29570}},
+        {"text": " after", "offsets": {"from": 29585, "to": 30150}},
+        {"text": " lunch", "offsets": {"from": 30165, "to": 30740}},
+        {"text": ".", "offsets": {"from": 30740, "to": 30740}}
+      ]
+    },
+    {
+      "text": " Today? I thought the press was booked.",
+      "offsets": {"from": 31060, "to": 33840},
+      "tokens": [
+        {"text": " Today", "offsets": {"from": 31060, "to": 31680}},
+        {"text": "?", "offsets": {"from": 31680, "to": 31680}},
+        {"text": " I", "offsets": {"from": 31860, "to": 32050}},
+        {"text": " thought", "offsets": {"from": 32065, "to": 32410}},
+        {"text": " the", "offsets": {"from": 32425, "to": 32570}},
+        {"text": " press", "offsets": {"from": 32585, "to": 33000}},
+        {"text": " was", "offsets": {"from": 33015, "to": 33280}},
+        {"text": " booked", "offsets": {"from": 33295, "to": 33840}},
+        {"text": ".", "offsets": {"from": 33840, "to": 33840}}
+      ]
+    },
+    {
+      "text": " Nope. The poster run finished early this morning.",
+      "offsets": {"from": 34150, "to": 37310},
+      "tokens": [
+        {"text": " Nope", "offsets": {"from": 34150, "to": 34550}},
+        {"text": ".", "offsets": {"from": 34550, "to": 34550}},
+        {"text": " The", "offsets": {"from": 34730, "to": 34980}},
+        {"text": " poster", "offsets": {"from": 34995, "to": 35450}},
+        {"text": " run", "offsets": {"from": 35465, "to": 35760}},
+        {"text": " finished", "offsets": {"from": 35775, "to": 36210}},
+        {"text": " early", "offsets": {"from": 36225, "to": 36620}},
+        {"text": " this", "offsets": {"from": 36635, "to": 36830}},
+        {"text": " morning", "offsets": {"from": 36845, "to": 37310}},
+        {"text": ".", "offsets": {"from": 37310, "to": 37310}}
+      ]
+    },
+    {
+      "text": " Great. Want me to cut the cream stock?",
+      "offsets": {"from": 37600, "to": 40340},
+      "tokens": [
+        {"text": " Great", "offsets": {"from": 37600, "to": 38040}},
+        {"text": ".", "offsets": {"from": 38040, "to": 38040}},
+        {"text": " Want", "offsets": {"from": 38220, "to": 38550}},
+        {"text": " me", "offsets": {"from": 38565, "to": 38760}},
+        {"text": " to", "offsets": {"from": 38775, "to": 38920}},
+        {"text": " cut", "offsets": {"from": 38935, "to": 39260}},
+        {"text": " the", "offsets": {"from": 39275, "to": 39420}},
+        {"text": " cream", "offsets": {"from": 39435, "to": 39880}},
+        {"text": " stock", "offsets": {"from": 39895, "to": 40340}},
+        {"text": "?", "offsets": {"from": 40340, "to": 40340}}
+      ]
+    },
+    {
+      "text": " Please. Save a few sheets for test prints.",
+      "offsets": {"from": 40630, "to": 43780},
+      "tokens": [
+        {"text": " Please", "offsets": {"from": 40630, "to": 41150}},
+        {"text": ".", "offsets": {"from": 41150, "to": 41150}},
+        {"text": " Save", "offsets": {"from": 41330, "to": 41720}},
+        {"text": " a", "offsets": {"from": 41735, "to": 41820}},
+        {"text": " few", "offsets": {"from": 41835, "to": 42090}},
+        {"text": " sheets", "offsets": {"from": 42105, "to": 42500}},
+        {"text": " for", "offsets": {"from": 42515, "to": 42730}},
+        {"text": " test", "offsets": {"from": 42745, "to": 43150}},
+        {"text": " prints", "offsets": {"from": 43165, "to": 43780}},
+        {"text": ".", "offsets": {"from": 43780, "to": 43780}}
+      ]
+    }
+  ]
+}

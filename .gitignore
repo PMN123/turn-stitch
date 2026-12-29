@@ -5,7 +5,13 @@ __pycache__/
 *.json
 !examples/whisper.json
 !examples/speakers.json
+!examples/studio/whisper.json
+!examples/studio/speakers.json
 *.wav
 *.mp3
 *.m4a
 .env*
+*.html
+!/review.html
+node_modules/
+preview/

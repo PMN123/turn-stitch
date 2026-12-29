@@ -1,0 +1,15 @@
+[
+  {"speaker": "Maya", "start_ms": 110, "end_ms": 3410},
+  {"speaker": "Theo", "start_ms": 3280, "end_ms": 7160},
+  {"speaker": "Jules", "start_ms": 6960, "end_ms": 10310},
+  {"speaker": "Maya", "start_ms": 10810, "end_ms": 13610},
+  {"speaker": "Theo", "start_ms": 14490, "end_ms": 17335},
+  {"speaker": "Jules", "start_ms": 17105, "end_ms": 20750},
+  {"speaker": "Maya", "start_ms": 20630, "end_ms": 23450},
+  {"speaker": "Theo", "start_ms": 23400, "end_ms": 27410},
+  {"speaker": "Jules", "start_ms": 27500, "end_ms": 31150},
+  {"speaker": "Maya", "start_ms": 30960, "end_ms": 34450},
+  {"speaker": "Jules", "start_ms": 34250, "end_ms": 37420},
+  {"speaker": "Theo", "start_ms": 38140, "end_ms": 40510},
+  {"speaker": "Jules", "start_ms": 40360, "end_ms": 43890}
+]

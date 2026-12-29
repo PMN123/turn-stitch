@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 from collections import defaultdict
+from collections.abc import Iterator
 from dataclasses import asdict, dataclass, replace
 import json
 from pathlib import Path
@@ -114,11 +115,10 @@ def load_intervals(data: list) -> list[Interval]:
     return sorted(merged, key=lambda interval: interval.start_ms)
 
 
-def assign(words: list[Word], intervals: list[Interval]) -> list[Word]:
-    """Scan sorted inputs. A unique largest positive overlap wins."""
+def assignments(words: list[Word], intervals: list[Interval]) -> Iterator[tuple[Word, dict[str, int]]]:
+    """Yield each assignment with the evidence used to make it."""
     active = []
     cursor = 0
-    result = []
     for word in words:
         while cursor < len(intervals) and intervals[cursor].start_ms < word.end_ms:
             active.append(intervals[cursor])
@@ -132,10 +132,15 @@ def assign(words: list[Word], intervals: list[Interval]) -> list[Word]:
         best = max(coverage.values(), default=0)
         winners = [speaker for speaker, duration in coverage.items() if duration == best]
         if len(winners) == 1:
-            result.append(replace(word, speaker=winners[0], reason="overlap"))
+            labeled = replace(word, speaker=winners[0], reason="overlap")
         else:
-            result.append(replace(word, speaker=None, reason="tie" if winners else "uncovered"))
-    return result
+            labeled = replace(word, speaker=None, reason="tie" if winners else "uncovered")
+        yield labeled, coverage
+
+
+def assign(words: list[Word], intervals: list[Interval]) -> list[Word]:
+    """Scan sorted inputs. A unique largest positive overlap wins."""
+    return [word for word, _ in assignments(words, intervals)]
 
 
 def group(words: list[Word], max_gap_ms: int = 2000) -> list[Word]:
@@ -175,12 +180,31 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--words", action="store_true", help="keep individual words")
     mode.add_argument("--max-gap-ms", type=int, default=2000, help="largest pause to join (default 2000)")
+    review_mode = parser.add_mutually_exclusive_group()
+    review_mode.add_argument("--review", type=Path, metavar="OUTPUT.html",
+                             help="create a standalone speaker review page")
+    review_mode.add_argument("--apply-review", type=Path, metavar="EDITS.json",
+                             help="apply a saved review before grouping")
     args = parser.parse_args()
+    if args.review and (args.words or args.json):
+        parser.error("--review cannot be combined with --words or --json")
     try:
         transcript = json.loads(args.transcript.read_text(encoding="utf-8"))
         intervals = json.loads(args.intervals.read_text(encoding="utf-8"))
-        rows = align(transcript, intervals, max_gap_ms=args.max_gap_ms, words=args.words)
-    except (OSError, ValueError) as error:
+        if args.review or args.apply_review:
+            import review
+
+            words = load_words(transcript)
+            spans = load_intervals(intervals)
+            source = review.source_id(words, spans)
+            if args.review:
+                review.write_page(args.review, source, assignments(words, spans), spans, args.max_gap_ms)
+                return
+            labeled = review.apply_edits(args.apply_review, source, assign(words, spans), spans)
+            rows = labeled if args.words else group(labeled, args.max_gap_ms)
+        else:
+            rows = align(transcript, intervals, max_gap_ms=args.max_gap_ms, words=args.words)
+    except (OSError, ValueError, RecursionError) as error:
         parser.error(str(error))
     if args.json:
         print(json.dumps([asdict(row) for row in rows], ensure_ascii=False, indent=2))
