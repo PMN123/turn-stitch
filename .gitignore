@@ -7,6 +7,8 @@ __pycache__/
 !examples/speakers.json
 !examples/studio/whisper.json
 !examples/studio/speakers.json
+!/tests/package.json
+!/tests/package-lock.json
 *.wav
 *.mp3
 *.m4a

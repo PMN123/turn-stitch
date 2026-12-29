@@ -1,4 +1,4 @@
-// Optional integration test. Requires Node, Playwright with Chromium, and Python 3.10+.
+// Offline integration tests. Requires Node, Playwright with Chromium, and Python 3.10+.
 const assert = require("node:assert/strict");
 const { execFileSync } = require("node:child_process");
 const fs = require("node:fs");
@@ -9,6 +9,8 @@ const { chromium } = require("playwright");
 
 const root = path.resolve(__dirname, "..");
 const example = ["examples/whisper.json", "examples/speakers.json"];
+// Allow for cold browser startup and scheduling delays on shared runners.
+const actionTimeout = 15_000;
 
 function cli(...args) {
   return execFileSync(process.env.PYTHON || "python3", ["-B", "turn_stitch.py", ...args],
@@ -24,7 +26,7 @@ async function download(page, selector, target) {
 async function check(browser, dir) {
   const context = await browser.newContext({ offline: true });
   const page = await context.newPage();
-  page.setDefaultTimeout(5000);
+  page.setDefaultTimeout(actionTimeout);
   const failures = [];
   page.on("pageerror", error => failures.push(error.message));
   page.on("request", request => {
@@ -105,7 +107,7 @@ async function check(browser, dir) {
 
 async function studio(browser, dir) {
   const page = await browser.newPage({offline: true, viewport: {width: 1440, height: 940}});
-  page.setDefaultTimeout(4000);
+  page.setDefaultTimeout(actionTimeout);
   const target = path.join(dir, "studio.html");
   const built = execFileSync(path.join(root, "demo.command"), ["--build-only", target],
     {encoding:"utf8", cwd:dir});
@@ -165,7 +167,7 @@ async function studio(browser, dir) {
 
 async function longTranscript(browser, dir) {
   const page = await browser.newPage({offline:true});
-  page.setDefaultTimeout(5000);
+  page.setDefaultTimeout(actionTimeout);
   const at = name => path.join(dir, name);
   const tokens = Array.from({length:25000}, (_, i) =>
     ({text: " word" + i, offsets:{from:i*400, to:i*400 + 350}}));

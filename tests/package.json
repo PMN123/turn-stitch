@@ -1,0 +1,10 @@
+{
+  "name": "turn-stitch-browser-tests",
+  "private": true,
+  "scripts": {
+    "test": "node browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

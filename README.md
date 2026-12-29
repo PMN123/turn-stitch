@@ -108,6 +108,11 @@ separate simultaneous voices beyond the evidence in those files.
 
 ## Verification
 
+The [Tests workflow](https://github.com/PMN123/turn-stitch/actions/workflows/tests.yml)
+runs the Python suite on 3.10 and 3.15 and the browser suite in headless
+Chromium on every push and pull request. To run the Python tests locally,
+use the standard library.
+
 ```sh
 python3 -B -m unittest -v
 ```
@@ -116,6 +121,19 @@ The tests cover the CLI, invalid inputs, punctuation, brief interruptions, ties,
 gaps, nested intervals, and pause limits. A seeded test checks 2,400 word
 assignments against an independent millisecond-by-millisecond reference.
 Review tests check safe HTML generation, source matching, invalid edits and
-CLI round trips. For the optional browser suite, run `node tests/browser.cjs`
-with Playwright and Chromium installed. Add `--screens` to save synthetic
-previews under `preview/`.
+CLI round trips.
+
+For browser tests, use Node.js 22 and npm. Playwright is a test dependency
+only. From the repository root, run the following commands on macOS.
+
+```sh
+cd tests
+npm ci --ignore-scripts
+export PLAYWRIGHT_BROWSERS_PATH=0
+./node_modules/.bin/playwright install --only-shell chromium
+npm test
+```
+
+The browser stays inside `tests/node_modules`. On Ubuntu, add `--with-deps`
+to the install command for the required system libraries. Run
+`npm test -- --screens` to save synthetic previews under `preview/`.
